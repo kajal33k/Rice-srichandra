@@ -26,8 +26,8 @@
                 </div>
                <div class="col-lg-3 col-md-6">
                     <h4 class="text-white mb-4">Contact</h4>
-                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Hyderabad, Telangana, India</p>
-                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91 98765 43210</p>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>Address, U.P. India</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91 99999 99999</p>
                     <p class="mb-2"><i class="fa fa-envelope me-3"></i>info@srichandragold.com</p>
                     <div class="d-flex pt-2">
                         <a class="btn btn-square btn-outline-light rounded-circle me-2" href=""><i class="fab fa-twitter"></i></a>
@@ -47,7 +47,7 @@
         <div class="container">
             <div class="row">
                 <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
-                    &copy; <a class="border-bottom" href="#">© 2026 SriChandra Gold,</a>, All Right Reserved.
+                    &copy; <a class="border-bottom" href="#">© 2026 SriChandra Gold</a>All Right Reserved.
                 </div>
                 <div class="col-md-6 text-center text-md-end">
                     <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->

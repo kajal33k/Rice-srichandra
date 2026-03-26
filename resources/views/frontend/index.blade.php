@@ -13,7 +13,7 @@
                             <div class="col-lg-8 text-center text-lg-start">
 
                   <!-- SMALL TAGLINE -->
-                    <span class="d-inline-block text-uppercase text-warning fw-semibold mb-3" style="letter-spacing:2px; font-size:14px;">
+                    <span class="bg-white rounded-lg p-2 d-inline-block text-uppercase text-success fw-semibold mb-3" style="letter-spacing:2px; font-size:14px;">
                       Soft & Silky Sona Masoori Rice
                       </span>
 
@@ -25,14 +25,20 @@
 
                 <!-- DESCRIPTION -->
                     <p class="text-white-50 mb-4" style="max-width:600px; font-size:16px;">
-                        SriChandra Gold delivers soft, silky, premium-quality Sona Masoori Rice with a strong focus on quality, purity, packaging excellence, and export reliability.
+                        Delivering high-quality BPT, HMT & JSR rice to global markets with purity, consistency, and trust.
                     </p>
 
                 <!-- BUTTON -->
-                     <a href="#" class="btn btn-primary px-4 py-3 fw-semibold shadow">
-                    Explore More →
+
+                  <div class="d-flex gap-2">
+                       <a href="#" class="btn btn-primary border-success px-4 py-3 fw-semibold shadow">
+                   Get Quote
                     </a>
 
+                     <a href="#" class="btn btn-transparent text-white border-white px-4 py-3 fw-semibold shadow">
+                   View Products
+                    </a>
+                  </div>
                         </div>
                             </div>
                         </div>
@@ -46,8 +52,8 @@
                                 <div class="col-lg-8 text-center text-lg-start">
 
     <!-- SMALL TAGLINE -->
-    <span class="d-inline-block text-uppercase text-warning fw-semibold mb-3" style="letter-spacing:2px; font-size:14px;">
-        Premium Rice Exporter — India
+    <span class="bg-white rounded-lg p-2 d-inline-block text-uppercase text-success fw-semibold mb-3" style="letter-spacing:2px; font-size:14px;">
+        Soft and Silky Sona Masoori Rice
     </span>
 
     <!-- MAIN HEADING -->
@@ -62,9 +68,15 @@
     </p>
 
     <!-- BUTTON -->
-    <a href="#" class="btn btn-primary px-4 py-3 fw-semibold shadow">
-        Explore More →
-    </a>
+   <div class="d-flex gap-2">
+                       <a href="#" class="btn btn-primary border-success px-4 py-3 fw-semibold shadow">
+                   Get Quote
+                    </a>
+
+                     <a href="#" class="btn btn-transparent text-white border-white px-4 py-3 fw-semibold shadow">
+                   View Products
+                    </a>
+                  </div>
 
 </div>
                             </div>
@@ -88,7 +100,7 @@
 
 
     <!-- Top Feature Start -->
-    <div class="container-fluid top-feature py-5 pt-lg-0">
+    <div class="container-fluid top-feature py-3 pt-lg-0">
         <div class="container py-5 pt-lg-0">
             <div class="row gx-0">
                 <div class="col-lg-4 wow fadeIn" data-wow-delay="0.1s">
@@ -135,35 +147,61 @@
     </div>
     <!-- Top Feature End -->
 
+    
 
     <!-- About Start -->
-  <div class="container-xxl py-5">
+<div class="container-xxl py-3">
+    <div class="container text-center">
+        
+        <!-- <p class="fs-5 fw-bold text-primary">About Us</p> -->
+
+        <h1 class="display-5 mb-4">About SriChandra Gold</h1>
+
+        <p class="mb-4 mx-auto" style="max-width: 800px;">
+            SriChandra Gold is a leading Indian rice export company dedicated to supplying premium 
+            Sona Masoori rice to international buyers. With years of experience in the rice industry, 
+            we understand the importance of quality, consistency, and trust in global trade.
+        </p>
+
+    </div>
+</div>
+
+  <div class="container-xxl py-4">
     <div class="container">
         <div class="row g-5 align-items-end">
 
             <!-- IMAGE -->
             <div class="col-lg-3 col-md-5 wow fadeInUp" data-wow-delay="0.1s">
-                <img class="img-fluid rounded" src="{{asset('assets/images/rice-grains.jpg')}}" alt="Rice Grains">
+                <img class="img-fluid rounded" src="{{asset('assets/images/about-rice.jpg')}}" alt="Rice Grains">
             </div>
 
             <!-- MAIN CONTENT -->
             <div class="col-lg-6 col-md-7 wow fadeInUp" data-wow-delay="0.3s">
                 
-                <h1 class="display-1 text-primary mb-0">25</h1>
-                <p class="text-primary mb-4">Years of Excellence</p>
+                     <h1 class="display-1 text-primary mb-0">25</h1>
+                    <p class="text-primary mb-4">Years of Excellence</p>
 
-                <h1 class="display-5 mb-4">
-                    Delivering Premium Sona Masoori Rice Worldwide
-                </h1>
+                     <h1 class="display-6 mb-4">
+                        Trusted Rice Export Partner from India
+                    </h1>
 
-                <p class="mb-4">
-                    At SriChandra Gold, we specialize in supplying high-quality Sona Masoori rice with unmatched purity and consistency. 
-                    Our advanced processing, hygienic packaging, and global export network ensure that every grain meets international standards.
-                </p>
+                <!-- ABOUT US CONTENT -->
+                     <p class="mb-2">
+                        <strong>SriChandra Gold</strong> is a trusted name in the global rice export industry, delivering premium quality 
+                         <strong>Sona Masoori rice</strong> from India to international markets. We specialize in BPT, HMT, and JSR varieties, 
+                        serving clients across the USA, Middle East, and Nepal.
+                     </p>
 
-                <a class="btn btn-primary py-3 px-4" href="">
+                    <p class="mb-2">
+                  With a strong focus on quality, hygiene, and timely delivery, we ensure our customers receive the best in every shipment.
+                    </p>
+
+            
+                   <div class="my-2">
+                     <a class="btn btn-primary py-3 px-4" href="">
                     Explore Products →
-                </a>
+                    </a>
+                   </div>
             </div>
 
             <!-- FEATURES -->
@@ -206,19 +244,19 @@
         <div class="container py-5">
             <div class="row g-5">
                 <div class="col-sm-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.1s">
-                    <h1 class="display-4 text-white" data-toggle="counter-up">1234</h1>
+                    <h1 class="display-4 text-white" data-toggle="counter-up">534</h1>
                     <span class="fs-5 fw-semi-bold text-light">Annual Capacity</span>
                 </div>
                 <div class="col-sm-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.3s">
-                    <h1 class="display-4 text-white" data-toggle="counter-up">1234</h1>
+                    <h1 class="display-4 text-white" data-toggle="counter-up">34</h1>
                     <span class="fs-5 fw-semi-bold text-light">Markets Served</span>
                 </div>
                 <div class="col-sm-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.5s">
-                    <h1 class="display-4 text-white" data-toggle="counter-up">1234</h1>
+                    <h1 class="display-4 text-white" data-toggle="counter-up">25</h1>
                     <span class="fs-5 fw-semi-bold text-light">Years in Export</span>
                 </div>
                 <div class="col-sm-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.7s">
-                    <h1 class="display-4 text-white" data-toggle="counter-up">1234</h1>
+                    <h1 class="display-4 text-white" data-toggle="counter-up">99</h1>
                     <span class="fs-5 fw-semi-bold text-light">Quality Score</span>
                 </div>
             </div>
@@ -228,7 +266,7 @@
 
 
     <!-- Features Start -->
-   <div class="container-xxl py-5">
+<div class="container-xxl py-5">
     <div class="container">
         <div class="row g-5 align-items-center">
 
@@ -238,13 +276,23 @@
                 <p class="fs-5 fw-bold text-primary">Why Choose Us</p>
 
                 <h1 class="display-5 mb-4">
-                    Trusted Partner for Premium Rice Supply & Export
+                    Your Reliable Partner for Quality Rice Export
                 </h1>
 
                 <p class="mb-4">
-                    At SriChandra Gold, we are committed to delivering high-quality Sona Masoori rice with unmatched consistency and purity. 
-                    Our modern processing methods, strict quality control, and reliable export network make us a trusted choice for global buyers.
+                    At SriChandra Gold, we focus on delivering premium Sona Masoori rice that meets global expectations. 
+                    From sourcing to packaging and export, every step is handled with precision to ensure quality, consistency, 
+                    and timely delivery for our international clients.
                 </p>
+
+                <!-- KEY POINTS -->
+                <ul class="list-unstyled mb-4">
+                    <li class="mb-2"><i class="fa fa-check text-primary me-2"></i> Premium quality grains</li>
+                    <li class="mb-2"><i class="fa fa-check text-primary me-2"></i> Strict quality control process</li>
+                    <li class="mb-2"><i class="fa fa-check text-primary me-2"></i> International export standards</li>
+                    <li class="mb-2"><i class="fa fa-check text-primary me-2"></i> Reliable supply chain management</li>
+                    <li class="mb-2"><i class="fa fa-check text-primary me-2"></i> Competitive pricing for bulk buyers</li>
+                </ul>
 
                 <a class="btn btn-primary py-3 px-4" href="">
                     Explore Products →
@@ -267,19 +315,21 @@
                                         <i class="fa fa-seedling fa-3x text-primary"></i>
                                     </div>
 
-                                    <h4 class="mb-0">Premium Quality Rice</h4>
+                                    <h4 class="mb-2">Premium Quality</h4>
+                                    <span>Finely processed grains with superior taste, texture, and purity.</span>
                                 </div>
                             </div>
 
-                            <!-- RELIABILITY -->
+                            <!-- QUALITY CONTROL -->
                             <div class="col-12 wow fadeIn" data-wow-delay="0.5s">
                                 <div class="text-center rounded py-5 px-4" style="box-shadow: 0 0 45px rgba(0,0,0,.08);">
                                     
                                     <div class="btn-square bg-light rounded-circle mx-auto mb-4" style="width:90px;height:90px;">
-                                        <i class="fa fa-handshake fa-3x text-primary"></i>
+                                        <i class="fa fa-shield-alt fa-3x text-primary"></i>
                                     </div>
 
-                                    <h4 class="mb-0">Trusted Partnerships</h4>
+                                    <h4 class="mb-2">Strict Quality Control</h4>
+                                    <span>Multiple quality checks to ensure consistency and export-grade standards.</span>
                                 </div>
                             </div>
 
@@ -287,14 +337,35 @@
                     </div>
 
                     <!-- COLUMN 2 -->
-                    <div class="col-md-6 wow fadeIn" data-wow-delay="0.7s">
-                        <div class="text-center rounded py-5 px-4" style="box-shadow: 0 0 45px rgba(0,0,0,.08);">
-                            
-                            <div class="btn-square bg-light rounded-circle mx-auto mb-4" style="width:90px;height:90px;">
-                                <i class="fa fa-shipping-fast fa-3x text-primary"></i>
+                    <div class="col-md-6">
+                        <div class="row g-4">
+
+                            <!-- EXPORT -->
+                            <div class="col-12 wow fadeIn" data-wow-delay="0.7s">
+                                <div class="text-center rounded py-5 px-4" style="box-shadow: 0 0 45px rgba(0,0,0,.08);">
+                                    
+                                    <div class="btn-square bg-light rounded-circle mx-auto mb-4" style="width:90px;height:90px;">
+                                        <i class="fa fa-globe fa-3x text-primary"></i>
+                                    </div>
+
+                                    <h4 class="mb-2">International Standards</h4>
+                                    <span>Compliant with global export regulations and packaging norms.</span>
+                                </div>
                             </div>
 
-                            <h4 class="mb-0">Global Export Network</h4>
+                            <!-- SUPPLY -->
+                            <div class="col-12 wow fadeIn" data-wow-delay="0.9s">
+                                <div class="text-center rounded py-5 px-4" style="box-shadow: 0 0 45px rgba(0,0,0,.08);">
+                                    
+                                    <div class="btn-square bg-light rounded-circle mx-auto mb-4" style="width:90px;height:90px;">
+                                        <i class="fa fa-truck fa-3x text-primary"></i>
+                                    </div>
+
+                                    <h4 class="mb-2">Reliable Supply</h4>
+                                    <span>Efficient logistics and timely delivery for bulk and wholesale orders.</span>
+                                </div>
+                            </div>
+
                         </div>
                     </div>
 
@@ -460,188 +531,98 @@
     </div>
     <!-- Quote End -->
 
+    <!-- exporter market -->
+<div class="container-fluid py-5 ">
+            <div class="container text-center">
 
-    <!-- Projects Start -->
-    <!-- <div class="container-xxl py-5">
-        <div class="container">
-            <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
-                <p class="fs-5 fw-bold text-primary">Our Projects</p>
-                <h1 class="display-5 mb-5">Some Of Our Wonderful Projects</h1>
+                 <!-- HEADING -->
+                 <p class="fs-5 fw-bold text-primary">Export Markets</p>
+
+                 <h1 class="display-5 mb-4">
+                    Delivering Quality Across Global Markets 🌍
+                </h1>
+
+                 <p class="mb-5 mx-auto" style="max-width: 700px;">
+                     SriChandra Gold proudly supplies premium Sona Masoori rice to international markets with reliable logistics, 
+                    export-grade packaging, and consistent quality trusted by global buyers.
+                </p>
+
+                <!-- COUNTRIES GRID -->
+                <div class="row g-4 justify-content-center">
+
+                     <!-- COUNTRY ITEM -->
+                <div class="col-6 col-md-4 col-lg-2 wow fadeInUp" data-wow-delay="0.1s">
+                     <div class="border rounded-pill py-3 px-3 shadow-sm bg-light">
+                    <span class="fw-bold">USA</span>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-4 col-lg-2 wow fadeInUp" data-wow-delay="0.2s">
+                    <div class="border rounded-pill py-3 px-3 shadow-sm bg-light">
+                         <span class="fw-bold">UAE</span>
+                    </div>
+                </div>
+
+                    <div class="col-6 col-md-4 col-lg-2 wow fadeInUp" data-wow-delay="0.3s">
+                        <div class="border rounded-pill py-3 px-3 shadow-sm bg-light">
+                            <span class="fw-bold">Saudi Arabia</span>
+                         </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-2 wow fadeInUp" data-wow-delay="0.4s">
+                        <div class="border rounded-pill py-3 px-3 shadow-sm bg-light">
+                             <span class="fw-bold">Nepal</span>
+                        </div>
+                    </div>
+
+                    <div class="col-6 col-md-4 col-lg-2 wow fadeInUp" data-wow-delay="0.5s">
+                        <div class="border rounded-pill py-3 px-3 shadow-sm bg-light">
+                            <span class="fw-bold">Qatar</span>
+                         </div>
+                    </div>
+
+                <div class="col-6 col-md-4 col-lg-2 wow fadeInUp" data-wow-delay="0.6s">
+                        <div class="border rounded-pill py-3 px-3 shadow-sm bg-light">
+                            <span class="fw-bold">Oman</span>
+                        </div>
+                    </div>
+
+                </div>
+
+             <!-- EXTRA TRUST LINE -->
+              <p class="mt-5 text-muted">
+                 Expanding our global footprint with trusted partners worldwide.
+             </p>
+
             </div>
-            <div class="row wow fadeInUp" data-wow-delay="0.3s">
-                <div class="col-12 text-center">
-                    <ul class="list-inline rounded mb-5" id="portfolio-flters">
-                        <li class="mx-2 active" data-filter="*">All</li>
-                        <li class="mx-2" data-filter=".first">Complete Projects</li>
-                        <li class="mx-2" data-filter=".second">Ongoing Projects</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="row g-4 portfolio-container">
-                <div class="col-lg-4 col-md-6 portfolio-item first wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="portfolio-inner rounded">
-                        <img class="img-fluid" src="{{asset('assets/images/rice-land.jpg')}}" alt="">
-                        <div class="portfolio-text">
-                            <h4 class="text-white mb-4">Landscaping</h4>
-                            <div class="d-flex">
-                                <a class="btn btn-lg-square rounded-circle mx-2" href="{{asset('assets/images/rice-land.jp')}}" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square rounded-circle mx-2" href=""><i class="fa fa-link"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item second wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="portfolio-inner rounded">
-                        <img class="img-fluid" src="{{asset('assets/images/puring-rice.jpg')}}" alt="">
-                        <div class="portfolio-text">
-                            <h4 class="text-white mb-4">Pruning plants</h4>
-                            <div class="d-flex">
-                                <a class="btn btn-lg-square rounded-circle mx-2" href="{{asset('assets/img/service-2.jpg')}}" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square rounded-circle mx-2" href=""><i class="fa fa-link"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item first wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="portfolio-inner rounded">
-                        <img class="img-fluid" src="{{asset('assets/img/service-3.jpg')}}" alt="">
-                        <div class="portfolio-text">
-                            <h4 class="text-white mb-4">Irrigation & Drainage</h4>
-                            <div class="d-flex">
-                                <a class="btn btn-lg-square rounded-circle mx-2" href="{{asset('assets/img/service-3.jpg')}}" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square rounded-circle mx-2" href=""><i class="fa fa-link"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item second wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="portfolio-inner rounded">
-                        <img class="img-fluid" src="{{asset('assets/img/service-4.jpg')}}" alt="">
-                        <div class="portfolio-text">
-                            <h4 class="text-white mb-4">Garden Maintenance</h4>
-                            <div class="d-flex">
-                                <a class="btn btn-lg-square rounded-circle mx-2" href="{{asset('assets/img/service-4.jpg')}}" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square rounded-circle mx-2" href=""><i class="fa fa-link"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item first wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="portfolio-inner rounded">
-                        <img class="img-fluid" src="{{asset('assets/img/service-5.jpg')}}" alt="">
-                        <div class="portfolio-text">
-                            <h4 class="text-white mb-4">Green Technology</h4>
-                            <div class="d-flex">
-                                <a class="btn btn-lg-square rounded-circle mx-2" href="{{asset('assets/img/service-5.jpg')}}" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square rounded-circle mx-2" href=""><i class="fa fa-link"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 portfolio-item second wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="portfolio-inner rounded">
-                        <img class="img-fluid" src="{{asset('assets/img/service-6.jpg')}}" alt="">
-                        <div class="portfolio-text">
-                            <h4 class="text-white mb-4">Urban Gardening</h4>
-                            <div class="d-flex">
-                                <a class="btn btn-lg-square rounded-circle mx-2" href="{{asset('assets/img/service-6.jpg')}}" data-lightbox="portfolio"><i class="fa fa-eye"></i></a>
-                                <a class="btn btn-lg-square rounded-circle mx-2" href=""><i class="fa fa-link"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+</div>
+    <!-- exporter market -->
+
+<!-- cta btn -->
+<div class="container-fluid bg-primary mt-5 ">
+    <div class="container">
+        <div class="bg-primary text-white rounded p-5 text-center position-relative overflow-hidden">
+
+            <!-- CONTENT -->
+            <h1 class="display-5 text-white mb-3">
+                Looking for a Reliable Rice Supplier?
+            </h1>
+
+            <p class="mb-4 fs-5">
+                Partner with SriChandra Gold for premium Sona Masoori rice. 
+                Get competitive pricing, consistent quality, and timely global delivery.
+            </p>
+
+            <!-- BUTTON -->
+            <a href="#" class="btn btn-light text-primary fw-bold py-3 px-5 rounded-pill">
+                Send Inquiry
+            </a>
+
         </div>
-    </div> -->
-    <!-- Projects End -->
+    </div>
+</div>
+<!-- end cta btn -->
 
-
-    <!-- Team Start -->
-    <!-- <div class="container-xxl py-5">
-        <div class="container">
-            <div class="text-center mx-auto wow fadeInUp" data-wow-delay="0.1s" style="max-width: 500px;">
-                <p class="fs-5 fw-bold text-primary">Our Team</p>
-                <h1 class="display-5 mb-5">Dedicated & Experienced Team Members</h1>
-            </div>
-            <div class="row g-4">
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                    <div class="team-item rounded">
-                        <img class="img-fluid" src="{{asset('assets/img/team-1.jpg')}}" alt="">
-                        <div class="team-text">
-                            <h4 class="mb-0">Doris Jordan</h4>
-                            <p class="text-primary">Landscape Designer</p>
-                            <div class="team-social d-flex">
-                                <a class="btn btn-square rounded-circle me-2" href=""><i class="fab fa-facebook-f"></i></a>
-                                <a class="btn btn-square rounded-circle me-2" href=""><i class="fab fa-twitter"></i></a>
-                                <a class="btn btn-square rounded-circle me-2" href=""><i class="fab fa-instagram"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                    <div class="team-item rounded">
-                        <img class="img-fluid" src="{{asset('assets/img/team-2.jpg')}}" alt="">
-                        <div class="team-text">
-                            <h4 class="mb-0">Johnny Ramirez</h4>
-                            <p class="text-primary">Garden Designer</p>
-                            <div class="team-social d-flex">
-                                <a class="btn btn-square rounded-circle me-2" href=""><i class="fab fa-facebook-f"></i></a>
-                                <a class="btn btn-square rounded-circle me-2" href=""><i class="fab fa-twitter"></i></a>
-                                <a class="btn btn-square rounded-circle me-2" href=""><i class="fab fa-instagram"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="team-item rounded">
-                        <img class="img-fluid" src="{{asset('assets/img/team-3.jpg')}}" alt="">
-                        <div class="team-text">
-                            <h4 class="mb-0">Diana Wagner</h4>
-                            <p class="text-primary">Senior Gardener</p>
-                            <div class="team-social d-flex">
-                                <a class="btn btn-square rounded-circle me-2" href=""><i class="fab fa-facebook-f"></i></a>
-                                <a class="btn btn-square rounded-circle me-2" href=""><i class="fab fa-twitter"></i></a>
-                                <a class="btn btn-square rounded-circle me-2" href=""><i class="fab fa-instagram"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div> -->
-    <!-- Team End -->
-
-
-    <!-- Testimonial Start -->
-    <!-- <div class="container-xxl py-5">
-        <div class="container">
-            <div class="row g-5">
-                <div class="col-lg-5 wow fadeInUp" data-wow-delay="0.1s">
-                    <p class="fs-5 fw-bold text-primary">Testimonial</p>
-                    <h1 class="display-5 mb-5">What Our Clients Say About Us!</h1>
-                    <p class="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit sed stet lorem sit clita duo justo.</p>
-                    <a class="btn btn-primary py-3 px-4" href="">See More</a>
-                </div>
-                <div class="col-lg-7 wow fadeInUp" data-wow-delay="0.5s">
-                    <div class="owl-carousel testimonial-carousel">
-                        <div class="testimonial-item">
-                            <img class="img-fluid rounded mb-3" src="{{asset('assets/img/testimonial-1.jpg')}}" alt="">
-                            <p class="fs-5">Dolores sed duo clita tempor justo dolor et stet lorem kasd labore dolore lorem ipsum. At lorem lorem magna ut et, nonumy et labore et tempor diam tempor erat.</p>
-                            <h4>Client Name</h4>
-                            <span>Profession</span>
-                        </div>
-                        <div class="testimonial-item">
-                            <img class="img-fluid rounded mb-3" src="{{asset('assets/img/testimonial-2.jpg')}}" alt="">
-                            <p class="fs-5">Dolores sed duo clita tempor justo dolor et stet lorem kasd labore dolore lorem ipsum. At lorem lorem magna ut et, nonumy et labore et tempor diam tempor erat.</p>
-                            <h4>Client Name</h4>
-                            <span>Profession</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div> -->
-    <!-- Testimonial End -->
 
 
 @endsection
