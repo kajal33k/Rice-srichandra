@@ -3,13 +3,13 @@
 
 <head>
     <meta charset="utf-8">
-    <title>@yield('title', 'Rice- Website')</title>
+    <title>@yield('title', 'Shri Chandra Gold')</title>
     <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta name="keywords" content="@yield('keywords', '')">
     <meta name="description" content="@yield('description', '')">
 
     <!-- Favicon -->
-    <link href="{{ asset('/assets/img/favicon.ico') }}" rel="icon">
+    <link href="{{ asset('/assets/images/logo.jpg') }}" rel="icon">
 
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600;700&family=Open+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -25,16 +25,37 @@
 
 
     <!-- Bootstrap -->
-    <link href="{{ asset('assets/css/bootstrap.min.css') }}" rel="stylesheet">
+    <link href="{{ asset('assets/css/bootstrap.min.css') }}?v={{ time() }}" rel="stylesheet">
     
 
     <!-- Custom CSS -->
-    <link href="{{ asset('assets/css/style.css') }}" rel="stylesheet">
+    <link href="{{ asset('assets/css/style.css') }}?v={{ time() }}" rel="stylesheet">
 
 </head>
 
 <body>
+    <!-- Rice Categories Start -->
+  <style>
+    .rice{
+       height: 350px;
+       object-fit: cover; 
+    }
 
+
+    .rice-card img {
+        height: 350px;
+        object-fit: cover;
+    }
+
+    .rice-card .card-body {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .rice-card .card-text {
+        flex-grow: 1;
+    }
+</style>
     <!-- HEADER -->
     @include('component.header')
 
@@ -67,7 +88,51 @@
 
     <script src="{{ asset('assets/js/main.js') }}"></script>
 
+<!-- CAPTCHA SCRIPT -->
+<script>
+    function generateCaptcha() {
+        let num1 = Math.floor(Math.random() * 10);
+        let num2 = Math.floor(Math.random() * 10);
 
+        document.getElementById("captchaQuestion").innerHTML =
+            `What is ${num1} + ${num2}? <span class="text-danger">*</span>`;
+
+        document.getElementById("captchaCorrect").value = num1 + num2;
+    }
+
+    generateCaptcha();
+
+    document.querySelector("form").addEventListener("submit", function (e) {
+
+        let form = this;
+
+        // 🔹 Reset previous errors
+        document.getElementById("captchaError").classList.add("d-none");
+
+        // 🔹 Check normal form validation first
+        if (!form.checkValidity()) {
+            e.preventDefault();
+            form.reportValidity(); // shows browser validation messages
+            return;
+        }
+
+        // 🔹 CAPTCHA validation
+        let userAnswer = document.getElementById("captchaInput").value.trim();
+        let correctAnswer = document.getElementById("captchaCorrect").value;
+
+        if (userAnswer === "" || userAnswer != correctAnswer) {
+            e.preventDefault();
+
+            document.getElementById("captchaError").classList.remove("d-none");
+
+            // Optional: regenerate CAPTCHA on wrong answer
+            generateCaptcha();
+            document.getElementById("captchaInput").value = "";
+
+            return;
+        }
+    });
+</script>
 
 </body>
 </html>

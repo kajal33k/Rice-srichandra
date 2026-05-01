@@ -2,18 +2,40 @@
 @section('content')
 
 <!-- Page Header Start -->
-    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container text-center py-5">
-            <h1 class="display-3 text-white mb-4 animated slideInDown">About Us</h1>
-            <nav aria-label="breadcrumb animated slideInDown">
-                <ol class="breadcrumb justify-content-center mb-0">
-                    <li class="breadcrumb-item"><a href="#">Home</a></li>
-                    <li class="breadcrumb-item"><a href="#">Pages</a></li>
-                    <li class="breadcrumb-item active" aria-current="page">About</li>
-                </ol>
-            </nav>
-        </div>
+  <div class="container-fluid page-header py-5 mb-5 wow fadeIn"
+     data-wow-delay="0.1s"
+     style="
+        background:
+        linear-gradient(rgba(18, 58, 90, 0.6), rgba(27, 63, 92, 0.6)),
+        url('{{ asset('assets/images/carousel-1.jpg') }}') center center no-repeat;
+        background-size: cover;
+        background-position: center;
+        min-height: 300px;
+     ">
+
+    <div class="container text-center py-5">
+
+        <h1 class="fw-bold text-white mb-3"
+            style="font-size: clamp(28px, 5vw, 60px);">
+            About Us
+        </h1>
+
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center mb-0">
+
+                <li class="breadcrumb-item">
+                    <a href="/" class="text-white text-decoration-none">Home</a>
+                </li>
+
+                <li class="breadcrumb-item active text-white-50" aria-current="page">
+                    About
+                </li>
+
+            </ol>
+        </nav>
+
     </div>
+</div>
     <!-- Page Header End -->
 
 
@@ -24,12 +46,12 @@
         
         <!-- <p class="fs-5 fw-bold text-primary">About Us</p> -->
 
-        <h1 class="display-5 mb-4">About SriChandra Gold</h1>
+        <h1 class="display-5 mb-4">About Srichandra Gold</h1>
 
         <p class="mb-4 mx-auto" style="max-width: 800px;">
-            SriChandra Gold is a leading Indian rice export company dedicated to supplying premium 
-            Sona Masoori rice to international buyers. With years of experience in the rice industry, 
-            we understand the importance of quality, consistency, and trust in global trade.
+            Srichandra Gold is a leading Indian rice export company dedicated to supplying premium 
+            rice to international buyers. With years of experience in the rice industry, 
+            we understand the importance of quality, consistency and trust in global trade.
         </p>
 
     </div>
@@ -47,7 +69,7 @@
             <!-- MAIN CONTENT -->
             <div class="col-lg-6 col-md-7 wow fadeInUp" data-wow-delay="0.3s">
                 
-                     <h1 class="display-1 text-primary mb-0">25</h1>
+                     <h1 class="display-1 text-primary mb-0">10</h1>
                     <p class="text-primary mb-4">Years of Excellence</p>
 
                      <h1 class="display-6 mb-4">
@@ -56,19 +78,19 @@
 
                 <!-- ABOUT US CONTENT -->
                      <p class="mb-2">
-                        <strong>SriChandra Gold</strong> is a trusted name in the global rice export industry, delivering premium quality 
-                         <strong>Sona Masoori rice</strong> from India to international markets. We specialize in BPT, HMT, and JSR varieties, 
-                        serving clients across the USA, Middle East, and Nepal.
+                        <strong>Srichandra Gold</strong> is a trusted name in the global rice export industry, delivering premium quality 
+                         rice from India to international markets. We specialize in BPT, HMT and JSR varieties, 
+                        serving clients across the USA, Middle East and Nepal.
                      </p>
 
                     <p class="mb-2">
-                  With a strong focus on quality, hygiene, and timely delivery, we ensure our customers receive the best in every shipment.
+                  With a strong focus on quality, hygiene and timely delivery, we ensure our customers receive the best in every shipment.
                     </p>
 
             
                    <div class="my-2">
-                     <a class="btn btn-primary py-3 px-4" href="">
-                    Explore Products →
+                     <a class="btn btn-primary py-3 px-4" href="{{ route('frontend.products') }}" style="background-color: #CBA75F; color: black; border-color: #091F5B;">
+                    Explore Products 
                     </a>
                    </div>
             </div>
@@ -83,7 +105,7 @@
                             <i class="fa fa-seedling fa-3x text-primary mb-3"></i>
                             <h4 class="mb-3">Premium Quality</h4>
                             <span>
-                                Carefully processed rice with superior texture, aroma, and taste, ensuring consistent quality in every batch.
+                                Carefully processed rice with superior texture, aroma and taste, ensuring consistent quality in every batch.
                             </span>
                         </div>
                     </div>
@@ -124,16 +146,16 @@
                 <div class="p-5 bg-white rounded-4 shadow-lg h-100 position-relative mission-card">
 
                     <!-- ICON -->
-                    <div class="icon-box mb-4">
-                        <i class="fa fa-bullseye fa-2x text-white"></i>
+                    <div class="icon-box mb-4" style="background-color: #FFFCED;">
+                        <i class="fa fa-bullseye fa-2x " style="color: #CBA75F;"></i>
                     </div>
 
-                    <h3 class="mb-3 text-primary">Our Mission</h3>
+                    <h3 class="mb-3 text-[#0D3A6E]">Our Mission</h3>
 
                     <p class="mb-0 text-muted">
                         To deliver premium-quality rice that meets international standards while 
                         building long-term relationships with global buyers through trust, 
-                        consistency, and reliable service.
+                        consistency and reliable service.
                     </p>
 
                 </div>
@@ -144,15 +166,15 @@
                 <div class="p-5 bg-white rounded-4 shadow-lg h-100 position-relative vision-card">
 
                     <!-- ICON -->
-                    <div class="icon-box mb-4 ">
-                        <i class="fa fa-eye fa-2x text-white"></i>
+                    <div class="icon-box mb-4 " style="background-color: #FFFCED;">
+                        <i class="fa fa-eye fa-2x " style="color: #CBA75F;"></i>
                     </div>
 
-                    <h3 class="mb-3 text-primary">Our Vision</h3>
+                    <h3 class="mb-3 text-[#0D3A6E]">Our Vision</h3>
 
                     <p class="mb-0 text-muted">
                         To become a globally recognized rice export brand known for purity, 
-                        superior quality, and dependable supply across international markets.
+                        superior quality and dependable supply across international markets.
                     </p>
 
                 </div>
@@ -230,9 +252,9 @@
                 </h1>
 
                 <p class="mb-4">
-                    We utilize modern milling, sorting, and packaging facilities to ensure 
+                    We utilize modern milling, sorting and packaging facilities to ensure 
                     every grain meets international export standards. Our infrastructure is 
-                    designed to maintain hygiene, preserve freshness, and deliver consistent quality.
+                    designed to maintain hygiene, preserve freshness and deliver consistent quality.
                 </p>
 
                 <ul class="list-unstyled">
@@ -246,7 +268,7 @@
 
             <!-- IMAGE -->
             <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.3s">
-                <img class="img-fluid rounded" src="{{asset('assets/images/infra.png')}}" alt="Rice Processing">
+                <img class="img-fluid rounded" src="{{asset('assets/images/export.jpg')}}" alt="Rice Processing">
             </div>
 
         </div>
@@ -254,6 +276,90 @@
 </div>
 <!-- infra -->
 
+<!-- team -->
+
+<div class="container-fluid py-5 bg-white">
+    <div class="container">
+
+        <!-- HEADING -->
+        <div class="text-center mb-5">
+            <p class="text-warning fw-bold">Our Team</p>
+            <h2 class="fw-bold">Connect With Our Experts</h2>
+            <p class="text-muted">Reach out to our leadership and sales team for business inquiries, exports` and partnerships.</p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- PERSON 1 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="p-4 border rounded-4 h-100 shadow-sm text-center">
+
+                    <h5 class="fw-bold mb-1">Vikas Bhardwaj</h5>
+                    <p class="text-warning small mb-2">Consultant</p>
+                      <!-- ICON + LABEL -->
+                    <div class="mb-2 d-flex justify-content-center align-items-center gap-2">
+                         <i class="fa fa-envelope fa-lg text-primary"></i>
+                        <strong>Email:</strong>
+                    </div>
+                    <a href="mailto:vikas.vrk1989@gmail.com" class="text-decoration-none text-muted"> vikas.vrk1989@gmail.com</a>
+                    <hr>
+
+
+                </div>
+            </div>
+
+            <!-- PERSON 2 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="p-4 border rounded-4 h-100 shadow-sm text-center">
+
+                    <h5 class="fw-bold mb-1">Pawan Sharma</h5>
+                    <p class="text-warning small mb-2">Sales Manager</p>
+                     <div class="mb-2 d-flex justify-content-center align-items-center gap-2">
+                         <i class="fa fa-envelope fa-lg text-primary"></i>
+                         <strong>Email:</strong>
+                    </div>
+                   <a href="mailto:pawanpk12@gmail.com" class="text-decoration-none text-muted">pawanpk12@gmail.com</a>
+                    <hr>
+
+                </div>
+            </div>
+
+            <!-- PERSON 3 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="p-4 border rounded-4 h-100 shadow-sm text-center">
+
+                    <h5 class="fw-bold mb-1">Chandra Vadan Samineni</h5>
+                    <p class="text-warning small mb-2">Managing Director</p>
+                     <div class="mb-2 d-flex justify-content-center align-items-center gap-2">
+                         <i class="fa fa-envelope fa-lg text-primary"></i>
+                            <strong>Email:</strong>
+                    </div>
+                     <a href="mailto:scvchandras@gmail.com" class="text-decoration-none text-muted">scvchandras@gmail.com</a>
+                    <hr>
+                    
+                </div>
+            </div>
+
+            <!-- PERSON 4 -->
+            <div class="col-lg-3 col-md-6">
+                <div class="p-4 border rounded-4 h-100 shadow-sm text-center">
+
+                    <h5 class="fw-bold mb-1">Satish Kumar Mande</h5>
+                    <p class="text-warning small mb-2">Operations Executive</p>
+                     <div class="mb-2 d-flex justify-content-center align-items-center gap-2">
+                         <i class="fa fa-envelope fa-lg text-primary"></i>
+                            <strong>Email:</strong>
+                    </div>
+                 <a href="mailto:mandesatishkumar@gmail.com" class="text-decoration-none text-muted">mandesatishkumar@gmail.com</a>
+                    <hr>
+                    
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
 
 
 @endsection

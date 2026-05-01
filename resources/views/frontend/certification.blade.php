@@ -1,185 +1,152 @@
 @extends('component.main')
 @section('content')
 
-<!-- Page Header Start -->
-    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container text-center py-5">
-            <h1 class="display-3 text-white mb-4 animated slideInDown">Certification</h1>
-            <nav aria-label="breadcrumb animated slideInDown">
-                <ol class="breadcrumb justify-content-center mb-0">
-                    <li class="breadcrumb-item"><a href="#">Home</a></li>
-                    <li class="breadcrumb-item"><a href="#">Pages</a></li>
-                    <li class="breadcrumb-item active" aria-current="page">Certification</li>
-                </ol>
-            </nav>
-        </div>
+<div class="container-fluid page-header py-5 mb-0 wow fadeIn"
+     data-wow-delay="0.1s"
+     style="
+        background:
+          linear-gradient(rgba(18, 58, 90, 0.6), rgba(27, 63, 92, 0.6)),
+        url('{{ asset('assets/images/carousel-1.jpg') }}') center center no-repeat;
+        background-size: cover;
+        background-position: center;
+        min-height: 300px;
+     ">
+
+    <div class="container text-center py-5">
+
+        <h1 class="fw-bold text-white mb-3"
+            style="font-size: clamp(28px, 5vw, 60px);">
+            Certification
+        </h1>
+
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center mb-0">
+
+                <li class="breadcrumb-item">
+                    <a href="/" class="text-white text-decoration-none">Home</a>
+                </li>
+
+                <li class="breadcrumb-item active text-white-50" aria-current="page">
+                    Certifications
+                </li>
+
+            </ol>
+        </nav>
+
     </div>
-    <!-- Page Header End -->
+</div>
+
 
     <!-- Certifications -->
-   
-<section class="py-5 bg-light">
-  <div class="container">
 
-    <!-- Title -->
-    <div class="text-center mb-5">
-      <h3 class="fw-bold display-6 text-dark">
-        Quality & Certifications
-      </h3>
-      <p class="text-muted">
-        Globally recognized standards ensuring premium export quality.
-      </p>
-    </div>
 
-    <!-- Cards -->
-    <div class="row g-4">
 
-      <!-- ISO -->
-      <div class="col-12 col-sm-6 col-md-3">
-        <div class="cert-card">
-          <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg" class="img-fluid" alt="ISO">
-          <div class="overlay"></div>
-          <h5>ISO Certified</h5>
-        </div>
-      </div>
 
-      <!-- FSSAI -->
-      <div class="col-12 col-sm-6 col-md-3">
-        <div class="cert-card">
-          <img src="https://images.pexels.com/photos/3182765/pexels-photo-3182765.jpeg" class="img-fluid" alt="FSSAI">
-          <div class="overlay"></div>
-          <h5>FSSAI Approved</h5>
-        </div>
-      </div>
-
-      <!-- APEDA -->
-      <div class="col-12 col-sm-6 col-md-3">
-        <div class="cert-card">
-          <img src="https://images.pexels.com/photos/256658/pexels-photo-256658.jpeg" class="img-fluid" alt="APEDA">
-          <div class="overlay"></div>
-          <h5>APEDA Registered</h5>
-        </div>
-      </div>
-
-      <!-- Export -->
-      <div class="col-12 col-sm-6 col-md-3">
-        <div class="cert-card">
-          <img src="https://images.pexels.com/photos/373543/pexels-photo-373543.jpeg" class="img-fluid" alt="Export">
-          <div class="overlay"></div>
-          <h5>Export Compliance</h5>
-        </div>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-<section class="py-5 bg-light">
+<div class="container-fluid py-5 bg-light">
     <div class="container">
-   
-    <div class="row g-4 mt-4">
-        <!-- Quality Assurance -->
-        <div class="col-12 col-md-6 col-lg-3">
-            <div class="d-flex flex-column align-items-center justify-content-center text-center p-4 bg-white rounded shadow-sm qa-card h-100">
-        
-            <!-- Icon -->
-                <span class="badge bg-primary text-white fs-5 mb-3">
-                    ✓
-                </span>
 
-            <!-- Title -->
-                <h6 class="fw-semibold mb-2">
-                    ISO 22000
-                </h6>
+        <!-- HEADING -->
+        <div class="text-center mb-5">
+            <p class="text-primary fw-bold">Certifications</p>
+            <h2 class="fw-bold">Our Compliance & Export Credentials</h2>
+            <p class="text-muted mx-auto" style="max-width:700px;">
+                We adhere to international standards and regulatory requirements to ensure safe, legal and high-quality rice exports worldwide.
+            </p>
+        </div>
 
-            <!-- Description -->
-                <p class="text-muted mb-0">
-                    International food safety management systems standard ensuring highest quality protocols.
-                </p>
+<div class="row g-4">
 
+    <!-- APEDA -->
+    <div class="col-lg-4 col-md-6">
+        <div class="p-4 border rounded-4 h-100 shadow-sm bg-white text-center card-hover">
+            <div class="mb-3">
+                <img src="{{ asset('assets/images/logo.jpg') }}" alt="APEDA Logo" style="height:60px;">
             </div>
-        </div>
-
-        <div class="col-12 col-md-6 col-lg-3">
-        <div class="d-flex flex-column align-items-center justify-content-center text-center p-4 bg-white rounded shadow-sm qa-card h-100">
-            
-            <!-- Icon -->
-            <span class="badge bg-primary text-white fs-5 mb-3">
-            ✓
-            </span>
-
-            <!-- Title -->
-            <h6 class="fw-semibold mb-2">
-            HACCP
-            </h6>
-
-            <!-- Description -->
-            <p class="text-muted mb-0">
-            Hazard Analysis Critical Control Points certification for systematic food safety management.
+            <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+                <div class="text-primary fs-5">
+                    <i class="fa fa-globe"></i>
+                </div>
+                <h5 class="fw-bold mb-0">APEDA Registration</h5>
+            </div>
+            <p class="text-muted mb-0 small">
+               Registered with the Agricultural and Processed Food Products Export Development Authority (APEDA), ensuring compliance with export standards for agricultural products including rice.
             </p>
-
-        </div>
-        </div>
-
-        <div class="col-12 col-md-6 col-lg-3">
-        <div class="d-flex flex-column align-items-center justify-content-center text-center p-4 bg-white rounded shadow-sm qa-card h-100">
-            
-            <!-- Icon -->
-            <span class="badge bg-primary text-white fs-5 mb-3">
-            ✓
-            </span>
-
-            <!-- Title -->
-            <h6 class="fw-semibold mb-2">
-            FSSAI
-            </h6>
-
-            <!-- Description -->
-            <p class="text-muted mb-0">
-            Food Safety and Standards Authority of India certification for domestic food safety compliance.
-            </p>
-
-        </div>
-        </div>
-
-        <div class="col-12 col-md-6 col-lg-3">
-        <div class="d-flex flex-column align-items-center justify-content-center text-center p-4 bg-white rounded shadow-sm qa-card h-100">
-            
-            <!-- Icon -->
-            <span class="badge bg-primary text-white fs-5 mb-3">
-            ✓
-            </span>
-
-            <!-- Title -->
-            <h6 class="fw-semibold mb-2">
-            APEDA
-            </h6>
-
-            <!-- Description -->
-            <p class="text-muted mb-0">
-            Agricultural and Processed Food Products Export Development Authority registration for export.
-            </p>
-
-        </div>
-        </div>
-
-
-            <!-- Bottom CTA -->
-        <div class="text-center mt-5">
-        
-
-        <a href="#contact" class="btn btn-primary mt-3 px-4 py-4 fw-semibold">
-            Request Certifications
-        </a>
         </div>
     </div>
-  </div>
-</section>
 
+    <!-- IEC -->
+    <div class="col-lg-4 col-md-6">
+        <div class="p-4 border rounded-4 h-100 shadow-sm bg-white text-center card-hover">
+            <div class="mb-3">
+                <img src="{{ asset('assets/images/logo.jpg') }}" alt="IEC Logo" style="height:60px;">
+            </div>
+            <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+                <div class="text-primary fs-5">
+                    <i class="fa fa-id-card"></i>
+                </div>
+                <h5 class="fw-bold mb-0">IEC (Import Export Code)</h5>
+            </div>
+            <p class="text-muted mb-0 small">
+               Possession of a valid IEC allows us to legally import and export goods internationally, ensuring smooth and compliant cross-border trade operations.
+            </p>
+        </div>
+    </div>
 
+    <!-- FSSAI -->
+    <div class="col-lg-4 col-md-6">
+        <div class="p-4 border rounded-4 h-100 shadow-sm bg-white text-center card-hover">
+            <div class="mb-3">
+                <img src="{{ asset('assets/images/logo.jpg') }}" alt="FSSAI Logo" style="height:60px;">
+            </div>
+            <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+                <div class="text-primary fs-5">
+                    <i class="fa fa-shield-alt"></i>
+                </div>
+                <h5 class="fw-bold mb-0">FSSAI Certified</h5>
+            </div>
+            <p class="text-muted mb-0 small">
+                Certified by the Food Safety and Standards Authority of India (FSSAI), guaranteeing food safety, hygiene and quality standards in our rice processing and packaging.
+            </p>
+        </div>
+    </div>
 
+    <!-- LUT -->
+    <div class="col-lg-4 col-md-6">
+        <div class="p-4 border rounded-4 h-100 shadow-sm bg-white text-center card-hover">
+            <div class="mb-3">
+                <img src="{{ asset('assets/images/logo.jpg') }}" alt="LUT Logo" style="height:60px;">
+            </div>
+            <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+                <div class="text-primary fs-5">
+                    <i class="fa fa-file-alt"></i>
+                </div>
+                <h5 class="fw-bold mb-0">LUT (Letter of Undertaking)</h5>
+            </div>
+            <p class="text-muted mb-0 small">
+                Enables us to export goods without paying IGST, improving cost efficiency and ensuring faster international trade transactions.
+            </p>
+        </div>
+    </div>
 
+    <!-- Export Insurance -->
+    <div class="col-lg-4 col-md-6">
+        <div class="p-4 border rounded-4 h-100 shadow-sm bg-white text-center card-hover">
+            <div class="mb-3">
+                <img src="{{ asset('assets/images/logo.jpg') }}" alt="Insurance Logo" style="height:60px;">
+            </div>
+            <div class="d-flex align-items-center justify-content-center gap-2 mb-2">
+                <div class="text-primary fs-5">
+                    <i class="fa fa-shield-alt"></i>
+                </div>
+                <h5 class="fw-bold mb-0">Export Insurance</h5>
+            </div>
+            <p class="text-muted mb-0 small">
+               Our shipments are protected with export insurance, safeguarding against risks such as payment defaults and transit losses for secure global trade.
+            </p>
+        </div>
+    </div>
+
+</div>
 
 
 

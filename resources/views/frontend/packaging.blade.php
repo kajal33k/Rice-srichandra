@@ -3,19 +3,181 @@
 
 
 <!-- Page Header Start -->
-    <div class="container-fluid page-header py-5 mb-5 wow fadeIn" data-wow-delay="0.1s">
-        <div class="container text-center py-5">
-            <h1 class="display-3 text-white mb-4 animated slideInDown">Packagaging</h1>
-            <nav aria-label="breadcrumb animated slideInDown">
-                <ol class="breadcrumb justify-content-center mb-0">
-                    <li class="breadcrumb-item"><a href="#">Home</a></li>
-                    <li class="breadcrumb-item"><a href="#">Pages</a></li>
-                    <li class="breadcrumb-item active" aria-current="page">Packaging</li>
-                </ol>
-            </nav>
-        </div>
+   <div class="container-fluid page-header py-5 mb-0 wow fadeIn"
+     data-wow-delay="0.1s"
+     style="
+        background:
+         linear-gradient(rgba(18, 58, 90, 0.6), rgba(27, 63, 92, 0.6)),
+        url('{{ asset('assets/images/carousel-1.jpg') }}') center center no-repeat;
+        background-size: cover;
+        background-position: center;
+        min-height: 300px;
+     ">
+
+    <div class="container text-center py-5">
+
+        <h1 class="fw-bold text-white mb-3"
+            style="font-size: clamp(28px, 5vw, 60px);">
+            Quality Assurance
+        </h1>
+
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center mb-0">
+
+                <li class="breadcrumb-item">
+                    <a href="/" class="text-white text-decoration-none">Home</a>
+                </li>
+
+                <li class="breadcrumb-item active text-white-50" aria-current="page">
+                    Quality Assurance
+                </li>
+
+            </ol>
+        </nav>
+
     </div>
+</div>
     <!-- Page Header End -->
+
+<!-- QUALITY PROCESS SECTION START -->
+<section class="py-5 bg-light" style="background:#f8f9fa;">
+
+  
+
+<!-- QUALITY INTRO SECTION START -->
+
+        <!-- HEADING -->
+        <h2 class="fw-bold mb-3 px-4 lg:px-0 text-center" style="font-size: clamp(28px, 4vw, 42px);">
+            The Srichandra Gold Standard
+        </h2>
+
+        <!-- SUBTEXT -->
+        <p class="text-muted py-5 px-4 lg:px-0" style="max-width:800px; margin:auto; font-size: clamp(15px, 2vw, 18px); line-height:1.7;">
+            In today’s rice market, consistency matters the most. At <strong>Srichandra Gold</strong>, 
+            our carefully designed quality process ensures that every grain you receive is uniform, clean and dependable. 
+            From sourcing to packaging, we maintain strict standards so our customers can rely on us for 
+            consistent quality and long-term trust in every bag.
+        </p>
+
+
+<!-- QUALITY INTRO SECTION END -->
+
+    <div class="container">
+
+        <!-- STEP 1 -->
+        <div class="row align-items-center bg-white rounded shadow-sm p-4 mb-4">
+
+            <!-- IMAGE -->
+            <div class="col-md-5 mb-3 mb-md-0">
+                <img src="{{ asset('assets/images/carefully paddy.png') }}" 
+                     class="img-fluid rounded" alt="Paddy">
+            </div>
+
+            <!-- CONTENT -->
+            <div class="col-md-7">
+                <h4 class="fw-bold text-primary mb-3">
+                    1. Careful Paddy Selection
+                </h4>
+
+                <p class="text-muted">
+                    We begin by sourcing high-quality paddy from trusted farmers, ensuring uniformity and purity from the very first stage.
+                </p>
+
+                <ul class="text-muted">
+                    <li>Consistent grain size & maturity</li>
+                    <li>Optimal moisture content</li>
+                    <li>Low impurities</li>
+                    <li>Farm-level traceability</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- STEP 2 -->
+        <!-- <div class="row align-items-center bg-white rounded shadow-sm p-4 mb-4 flex-md-row-reverse">
+
+            <div class="col-md-5 mb-3 mb-md-0">
+                <img src="{{ asset('assets/images/milling.jpg') }}" 
+                     class="img-fluid rounded" alt="Milling">
+            </div>
+
+            <div class="col-md-7">
+                <h4 class="fw-bold text-primary mb-3">
+                    2. Advanced Milling Process
+                </h4>
+
+                <p class="text-muted">
+                    Our modern milling ensures minimal grain damage and a superior finish that enhances both appearance and cooking quality.
+                </p>
+
+                <ul class="text-muted">
+                    <li>Gentle dehusking</li>
+                    <li>Precision polishing</li>
+                    <li>Automated sorting</li>
+                    <li>Hygienic processing</li>
+                </ul>
+            </div>
+        </div> -->
+
+      
+        <!-- STEP 4 -->
+        <div class="row align-items-center bg-white rounded shadow-sm p-4 mb-4 flex-md-row-reverse">
+
+            <div class="col-md-5 mb-3 mb-md-0">
+                <img src="{{ asset('assets/images/secure.png') }}" 
+                     class="img-fluid rounded" alt="Packaging">
+            </div>
+
+            <div class="col-md-7">
+                <h4 class="fw-bold text-primary mb-3">
+                    2. Secure Packaging
+                </h4>
+
+                <p class="text-muted">
+                    Our packaging ensures freshness, protection and long shelf life during storage and transportation.
+                </p>
+
+                <ul class="text-muted">
+                    <li>Food-grade packaging</li>
+                    <li>Moisture protection</li>
+                    <li>Clear labeling</li>
+                    <li>Custom packaging options</li>
+                </ul>
+            </div>
+          </div>
+
+  
+  <!-- STEP 3 -->
+        <div class="row align-items-center bg-white rounded shadow-sm p-4 mb-4">
+
+            <div class="col-md-5 mb-3 mb-md-0">
+                <img src="{{ asset('assets/images/strict quality.png') }}" 
+                     class="img-fluid rounded" alt="Quality Check">
+            </div>
+
+            <div class="col-md-7">
+                <h4 class="fw-bold text-primary mb-3">
+                    3. Strict Quality Control
+                </h4>
+
+                <p class="text-muted">
+                    Every batch undergoes rigorous inspection to maintain consistency and meet our high-quality standards.
+                </p>
+
+                <ul class="text-muted">
+                    <li>Multi-stage inspection</li>
+                    <li>Process monitoring</li>
+                    <li>Batch verification</li>
+                    <li>Quality assurance checks</li>
+                </ul>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+<!-- QUALITY ASSURANCE SECTION END -->
+
 
 <section class="py-5 bg-light">
   <div class="container">
@@ -32,7 +194,7 @@
     <div class="text-center mb-5">
       <p class="text-muted mx-auto" style="max-width:700px;">
         From retail pouches to bulk container loads, our packaging ensures durability,
-        compliance, and branding flexibility for international markets.
+        compliance and branding flexibility for international markets.
       </p>
     </div>
 
@@ -111,7 +273,7 @@
               <td>2,000 pcs</td>
             </tr>
             <tr>
-              <td>25 kg</td>
+              <td>26 kg</td>
               <td>Bulk Wholesale</td>
               <td>PP Woven Bag</td>
               <td>1,000 pcs</td>
@@ -154,7 +316,7 @@
           </div>
 
           <div class="d-flex justify-content-between border-bottom py-2">
-            <span class="text-muted">25kg Bags</span>
+            <span class="text-muted">26kg Bags</span>
             <span class="fw-medium">~1,000 bags</span>
           </div>
 
@@ -176,7 +338,7 @@
           </div>
 
           <div class="d-flex justify-content-between border-bottom py-2">
-            <span class="text-muted">25kg Bags</span>
+            <span class="text-muted">26kg Bags</span>
             <span class="fw-medium">~1,100 bags</span>
           </div>
 
